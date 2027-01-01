@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 - unreleased
+## 1.0.0 - 2027-01-01
 
 - First release: a Converter Studio menu in Writer, Calc, Impress and Draw.
 - Insert HEIC, HEIF and AVIF pictures and camera RAW photos (CR2, NEF, ARW, DNG).
